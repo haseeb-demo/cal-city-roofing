@@ -1,0 +1,215 @@
+{
+  "longitude": -119.7044593,
+  "input_id": "48f98cb7-6f58-4882-9724-5d6d412eba8b",
+  "link": "https://www.google.com/maps/place/Cal+City+Roofing/data=!4m7!3m6!1s0x80945da41f54e34d:0xacb68cd133d12d16!8m2!3d36.7483815!4d-119.7044593!16s%2Fg%2F11c2jb71pb!19sChIJTeNUH6RdlIARFi3RM9GMtqw?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "12445289450430344470",
+  "title": "Cal City Roofing",
+  "categories": [
+    "Roofing contractor"
+  ],
+  "category": "Roofing contractor",
+  "address": "5506 E Grant Ave, Fresno, CA 93727",
+  "open_hours": {
+    "Friday": [
+      "7 AM–8 PM"
+    ],
+    "Monday": [
+      "7 AM–8 PM"
+    ],
+    "Saturday": [
+      "8 AM–4 PM"
+    ],
+    "Sunday": [
+      "8 AM–3 PM"
+    ],
+    "Thursday": [
+      "7 AM–8 PM"
+    ],
+    "Tuesday": [
+      "7 AM–8 PM"
+    ],
+    "Wednesday": [
+      "7 AM–8 PM"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "(559) 800-2544",
+  "plus_code": "P7XW+96 Fresno, California",
+  "review_count": 18,
+  "review_rating": 4.7,
+  "reviews_per_rating": {
+    "1": 1,
+    "2": 0,
+    "3": 1,
+    "4": 0,
+    "5": 16
+  },
+  "latitude": 36.7483815,
+  "longtitude": -119.7044593,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjzLgMrvRsq5h2G3sVTp2j1LC68UZRbll41TnQXLliGHbBGOtwOvhjWcD_EbYiiHmkX4-GS3UAtKTn9i3NGW_S0jxEkCSyiSmHmOCwlGKEpYhRBPCB4nEHYArAvX0roeO26WgcwFAC51ixo=w408-h306-k-no",
+  "timezone": "America/Los_Angeles",
+  "price_range": "",
+  "data_id": "0x80945da41f54e34d:0xacb68cd133d12d16",
+  "street_view_url": "",
+  "place_id": "ChIJTeNUH6RdlIARFi3RM9GMtqw",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "109210317816982126355",
+    "name": "Cal City Roofing (Owner)",
+    "link": "https://www.google.com/maps/contrib/109210317816982126355"
+  },
+  "complete_address": {
+    "borough": "Roosevelt",
+    "street": "5506 E Grant Ave",
+    "city": "Fresno",
+    "postal_code": "93727",
+    "state": "California",
+    "country": "US"
+  },
+  "credit_cards_accepted": null,
+  "about": [
+    {
+      "id": "accessibility",
+      "name": "Accessibility",
+      "options": [
+        {
+          "name": "Wheelchair accessible entrance",
+          "enabled": true
+        },
+        {
+          "name": "Wheelchair accessible parking lot",
+          "enabled": true
+        }
+      ]
+    }
+  ],
+  "user_reviews": [
+    {
+      "Name": "Wolfslice",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocKBQFoRugEoT_jpVZv_R1C36nDFWOro9I36xJ1tWIL_zc7UgA=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Here's an important thing: Jose actually answers his phone! Anyone who tries to get some contracted work done in Fresno knows how difficult it can be to actually get people to answer, let alone show up for a quote. Jose was on time for the estimate and always professional, gave us a good quote and we ended up using him for our new roof (+ a bunch of related woodwork, removing old dry rot, etc). It was a pretty big project, and about a weeks worth of work.\n\nHis crew worked cleanly and fast and always communicated what they were doing. I highly recommend at least getting a quote from Jose before settling on anyone else.",
+      "Images": [
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WjxPseY9uGhgjgvd5amy_k3Cr6MVOf7cjOAEhp-fpHaC8YGqmdRszCKv8HEvGTY2tFcILQQP5ZoSie_npeG8RzdJYHgbjz_8qzJYOAxasm2chWMdZ1MT58Urc6gJWww7IYl-jH8LQ=k-no",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WgO6rs3v3Yo9mNGc_LJqh_uSTPSp2HiWJ0PjC-Z19m4_PAMN2R_LvtGtIpcNTVUJufW480c_o84hi2SZlTx-cpPKWjSWXiHgFhHt-tAJztEM-p8BsxeW0HR0V7fbCVrb80WQDop=k-no"
+      ],
+      "When": "6 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSUQ4eWRPSVhREAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/106564325921059302835/reviews?hl=en-US",
+      "posted_at_unix_micros": 1595200886157332,
+      "updated_at_unix_micros": 1595200886157332,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Here's an important thing: Jose actually answers his phone! Anyone who tries to get some contracted work done in Fresno knows how difficult it can be to actually get people to answer, let alone show up for a quote. Jose was on time for the estimate and always professional, gave us a good quote and we ended up using him for our new roof (+ a bunch of related woodwork, removing old dry rot, etc). It was a pretty big project, and about a weeks worth of work.\n\nHis crew worked cleanly and fast and always communicated what they were doing. I highly recommend at least getting a quote from Jose before settling on anyone else.",
+      "text_translated": "",
+      "published_at": "2020-07-19T23:21:26.157332Z"
+    },
+    {
+      "Name": "Michael Ginsberg",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocImbonLjXkMKwRxTewjb7zgxP2QN75D-TmH9u6gBmXtlnZEoA=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "I had a skylight that was leaking. When I searched for a roofing contractor, Jose‘s name appeared over and over again. I kept reading about how people were surprised that the owner answered his own phone and came out the same day to inspect the job. This was the same experience we had. Jose answered, and we talked. He was at my house two hours later, he reviewed our options, and by noon the next day, the job was taken care of. Not only was the job done correctly, but Jose‘s knowledge and experience were extremely insightful and I have to say, the price was right.  Our regular routine had always been to find at least three contractors and get bids.  After meeting Jose, I didn’t talk to anybody else. I/we 100% recommend Jose to anybody looking for any roofing work.",
+      "Images": null,
+      "When": "2 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSURkenUzd2FREAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/112061133576392701598/reviews?hl=en-US",
+      "posted_at_unix_micros": 1708717717591802,
+      "updated_at_unix_micros": 1708717717591802,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "I had a skylight that was leaking. When I searched for a roofing contractor, Jose‘s name appeared over and over again. I kept reading about how people were surprised that the owner answered his own phone and came out the same day to inspect the job. This was the same experience we had. Jose answered, and we talked. He was at my house two hours later, he reviewed our options, and by noon the next day, the job was taken care of. Not only was the job done correctly, but Jose‘s knowledge and experience were extremely insightful and I have to say, the price was right.  Our regular routine had always been to find at least three contractors and get bids.  After meeting Jose, I didn’t talk to anybody else. I/we 100% recommend Jose to anybody looking for any roofing work.",
+      "text_translated": "",
+      "reply_text_original": "Thank you for your review.  \nWe appreciate your business.  ",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1708720536000000,
+      "reply_updated_at_unix_micros": 1708720536000000,
+      "published_at": "2024-02-23T19:48:37.591802Z"
+    },
+    {
+      "Name": "Darla Beeson",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjXQSnZ4vav85k1ZT5aeTKplmFRSfP5T532cRZVOeDl2MaXt9rFr=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "I called Cal City Roofing hoping to at least get an appointment for a roof repair. He not only scheduled an appointment for within the hour, but he completed the repair as he wanted our roof ready for the upcoming storm.  He showed up quickly, was very nice- professional and respectful; and completed the repair with quality work. I wholeheartedly recommend Cal City Roofing and will use them for all of our future roofing needs.\n\nThank you Cal City Roofing!!!",
+      "Images": null,
+      "When": "3 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSURoenYtQjh3RRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/101185411492399070366/reviews?hl=en-US",
+      "posted_at_unix_micros": 1678328943762567,
+      "updated_at_unix_micros": 1678328943762567,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "I called Cal City Roofing hoping to at least get an appointment for a roof repair. He not only scheduled an appointment for within the hour, but he completed the repair as he wanted our roof ready for the upcoming storm.  He showed up quickly, was very nice- professional and respectful; and completed the repair with quality work. I wholeheartedly recommend Cal City Roofing and will use them for all of our future roofing needs.\n\nThank you Cal City Roofing!!!",
+      "text_translated": "",
+      "reply_text_original": "Thank you for leaving your review.  We greatly appreciate your business!\n",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1678330495000000,
+      "reply_updated_at_unix_micros": 1678330495000000,
+      "published_at": "2023-03-09T02:29:03.762567Z"
+    },
+    {
+      "Name": "Felicia Martinez",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJBdwvCeWPw5ZgOKG7Juw37NwydeuJBEsZnd6KHwIvJ_yE4=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Hard working crew that did a great job roofing my home. The roof was really bad, leaking in several places. Plus a very old shed that was also in need of a new roof. All sheathing was replaced through out and new fascia on the shed, plus new roofing on my patio. All my questions were answered and any concerns were addressed quickly. I LOVE my new roof! It looks so good! I'm in the process of painting my house now. It's going to look like a brand new home when It's all done. Thanks Jose and crew of Cal City Roofing!!!",
+      "Images": null,
+      "When": "Edited 7 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSURBbGVTa2p3RRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/112431770498572402153/reviews?hl=en-US",
+      "posted_at_unix_micros": 1528900381190000,
+      "updated_at_unix_micros": 1552665332248896,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Hard working crew that did a great job roofing my home. The roof was really bad, leaking in several places. Plus a very old shed that was also in need of a new roof. All sheathing was replaced through out and new fascia on the shed, plus new roofing on my patio. All my questions were answered and any concerns were addressed quickly. I LOVE my new roof! It looks so good! I'm in the process of painting my house now. It's going to look like a brand new home when It's all done. Thanks Jose and crew of Cal City Roofing!!!",
+      "text_translated": "",
+      "published_at": "2018-06-13T14:33:01.19Z"
+    },
+    {
+      "Name": "Teng Yang",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocKUrPehl9OKdAwFpS8YELgSEjybzUSjBKS8-LR9VmtRaUfRzQ=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "I needed a roof replacement and chose cal city after getting a quote from several places. They are very friendly and professional, scheduling an appointment was quick and easy and they answered all the questions I had and more. During the roofing process I was always kept in touch with what was going on and how far they are along and if there were any changes.",
+      "Images": null,
+      "When": "6 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSURpZ05xQWdnRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/110384730494439033984/reviews?hl=en-US",
+      "posted_at_unix_micros": 1605906221345992,
+      "updated_at_unix_micros": 1605906807020930,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "I needed a roof replacement and chose cal city after getting a quote from several places. They are very friendly and professional, scheduling an appointment was quick and easy and they answered all the questions I had and more. During the roofing process I was always kept in touch with what was going on and how far they are along and if there were any changes.",
+      "text_translated": "",
+      "reply_text_original": "Thank you for your 5 star rating and your review. Extremely\ngrateful for your business.",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1605906601000000,
+      "reply_updated_at_unix_micros": 1605906988000000,
+      "published_at": "2020-11-20T21:03:41.345992Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
